@@ -1,0 +1,15 @@
+# YOLOv8 Traffic Detection Dataset
+
+path: C:\Users\User\Downloads\traffic4class_project\traffic4class_project\yolo_dataset_4class
+
+train: images/train
+val: images/val
+test: images/test
+
+nc: 4
+
+names:
+  0: truck
+  1: green light
+  2: stop sign
+  3: speed limit 50

@@ -1,0 +1,25 @@
+# 4-Class Traffic Detection Dataset
+# Filtered from: Traffic Violation Detection Dataset (23 classes)
+# Source: https://www.kaggle.com/datasets/guisahanes/traffic-violation-detection-dataset
+#
+# IMPORTANT: Run filter_dataset.py first to generate this dataset from the raw Kaggle download.
+#            After running it, `path` below will be set automatically in the output data.yaml.
+#
+# New class mapping (remapped from original IDs):
+#   Original 2  (truck)          → New 0
+#   Original 6  (green light)    → New 1
+#   Original 7  (stop sign)      → New 2
+#   Original 13 (speed limit 50) → New 3
+
+path: ./yolo_dataset_4class
+train: images/train
+val:   images/val
+test:  images/test
+
+nc: 4
+
+names:
+  0: truck
+  1: green light
+  2: stop sign
+  3: speed limit 50
